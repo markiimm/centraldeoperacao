@@ -1,3 +1,15 @@
+# Central de Operações
+
+Dashboard que representa a rotina de um analista de suporte N2 em portaria remota: mosaico de câmeras, status dos dispositivos, fila de chamados por SLA e o fluxo de atendimento, da abertura à validação com o morador.
+
+**Ver online:** https://centraldeoperacao.vercel.app
+
+Feito em HTML, CSS e JavaScript puro, num único arquivo. É uma demonstração de interface: nenhum equipamento real é acessado.
+
+Para rodar, abra o `index.html` no navegador.
+
+## Telas
+
 <img width="1600" height="1790" alt="01-visao-geral" src="https://github.com/user-attachments/assets/a746e28a-2625-463d-bf84-4f28cd601c3d" />
 <img width="815" height="782" alt="02-mosaico-cameras" src="https://github.com/user-attachments/assets/f5d945fa-7c78-430e-b6f5-43ca027111a6" />
 <img width="417" height="850" alt="03-fila-dispositivos" src="https://github.com/user-attachments/assets/f0f881d8-7f37-4933-b948-7f895c3bb3d6" />
